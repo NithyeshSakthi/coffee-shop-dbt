@@ -155,6 +155,8 @@ CROSS JOIN cte
 
 ----
 --- =========2. Staging scripts
+<!-- Staging
+is a clean, 1-to-1 layer over each source: rename, cast, fix units, dedupe. Nobusiness logic, no joins across tables. -->
 --- rename, cast, fix units, dedupe. Nobusiness logic, no joins across tables.
 
 --- customer table staging

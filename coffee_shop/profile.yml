@@ -11,4 +11,4 @@ coffee_shop:
       schema: DEV
       threads: 4
       private_key_path: D:\2026job\DBT\coffeeshop_dbt\rsa_key.p8
-      private_key_passphrase: q
+      private_key_pass``phrase: q

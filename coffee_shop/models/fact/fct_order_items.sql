@@ -1,3 +1,14 @@
+{{
+  config(
+    materialized = 'incremental',
+    incremental_strategy = 'microbatch',
+    event_time = 'ordered_at',
+    batch_size = 'month',
+    begin= '2024-01-01',
+    lookback =1 
+    )
+}} 
+
 SElECT 
     i.order_item_id,
     i.order_id,
